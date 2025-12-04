@@ -1,0 +1,1 @@
+package jsy.jpa.repository;
